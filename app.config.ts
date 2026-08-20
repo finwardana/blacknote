@@ -7,7 +7,8 @@ import type { ExpoConfig } from "expo/config";
 // Bundle ID can only contain letters, numbers, and dots
 // Android requires each dot-separated segment to start with a letter
 const rawBundleId = "com.app.blacknote";
-const bundleId =
+const rawBundleId = "com.app.blacknote";
+const bundleId = (
   rawBundleId
     .replace(/[-_]/g, ".") // Replace hyphens/underscores with dots
     .replace(/[^a-zA-Z0-9.]/g, "") // Remove invalid chars
@@ -21,8 +22,7 @@ const bundleId =
       return /^[a-zA-Z]/.test(segment) ? segment : "x" + segment;
     })
     .join(".") || "space.manus.app"
-// Extract timestamp from bundle ID and prefix with "manus" for deep link scheme
-// e.g., "space.manus.my.app.t20240115103045" -> "manus20240115103045"
+);
 const timestamp = bundleId.split(".").pop()?.replace(/^t/, "") ?? "";
 const schemeFromBundleId = `manus${timestamp}`;
 
