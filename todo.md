@@ -1,0 +1,93 @@
+# Project TODO
+
+- [x] Menyiapkan proyek Expo mobile BlackNote
+- [x] Menulis rencana desain antarmuka portrait dan one-handed
+- [x] Mengubah palet aplikasi menjadi dominan hitam dengan aksen ungu elektrik
+- [x] Membuat logo/icon BlackNote dan menerapkannya ke seluruh konfigurasi asset aplikasi
+- [x] Membuat beranda dengan pencarian, daftar kartu catatan, keadaan kosong, dan tombol tambah
+- [x] Membuat editor catatan untuk judul dan isi
+- [x] Menambahkan pemilihan gambar dari galeri dan preview lampiran
+- [x] Menyimpan catatan secara lokal dengan AsyncStorage
+- [x] Membuat detail catatan dan alur edit
+- [x] Menambahkan favorit dan penghapusan dengan konfirmasi
+- [x] Menambahkan tab Favorit dan Pengaturan
+- [x] Menambahkan feedback tekan dan haptic pada aksi utama
+- [ ] Menulis pengujian unit untuk penyimpanan dan penyaringan catatan
+- [x] Menjalankan type-check, lint, dan test
+- [ ] Membuat checkpoint final agar proyek siap dipublikasikan melalui UI
+- [x] Memastikan konten tidak menyentuh area status bar jam, sinyal, dan Wi‑Fi
+- [x] Menata ikon tab kecil di sebelah kiri label, bukan di bawah label
+- [x] Menampilkan thumbnail gambar kecil di sebelah kiri teks pada kartu catatan
+- [x] Menambahkan setup Kata Sandi 1 dan Kata Sandi 2 dengan dukungan huruf, angka, dan simbol
+- [x] Memisahkan catatan berdasarkan ruang sandi yang sedang dibuka
+- [x] Mengunci layar sandi agar tombol Back tidak dapat melewatinya
+- [x] Mengunci ulang aplikasi saat dibuka kembali atau kembali dari background
+- [ ] Menambahkan pengujian alur sandi dan isolasi data antar ruang
+- [x] Menetralkan teks layar unlock agar hanya meminta kata sandi tanpa menyebut sandi 1 atau 2
+- [x] Mengganti nama aplikasi menjadi FINWARD
+- [x] Membuat logo widget huruf F putih di tengah bidang hitam
+- [x] Menerapkan logo baru ke seluruh asset ikon, splash, favicon, dan adaptive icon
+- [x] Mengubah seluruh palet antarmuka menjadi hitam-putih tanpa aksen ungu
+- [x] Memperbaiki alur crop foto agar kembali ke editor dan gambar tersimpan tanpa memicu layar sandi
+- [x] Menghapus semua keterangan Ruang 1 dan Ruang 2 dari tampilan aplikasi
+- [x] Mengganti seluruh teks BlackNote atau Black Notes menjadi FINWARD
+- [x] Mengganti ikon catatan di layar sandi dengan logo F FINWARD
+- [ ] Menambahkan pengujian regresi untuk upload/crop dan teks branding
+- [x] Membuat switch mode gelap dan terang pada Pengaturan berfungsi serta tersimpan
+- [x] Memperbaiki tombol Favorite agar perubahan tersimpan di catatan aktif
+- [x] Memastikan tab Favorite hanya menampilkan catatan yang ditandai favorit
+- [ ] Menambahkan pengujian regresi untuk tema dan Favorite
+- [x] Menyalin foto hasil crop ke penyimpanan internal FINWARD sebelum menyimpan catatan
+- [x] Memulihkan hasil picker Android lalu menyalinnya ke penyimpanan internal
+- [x] Menghapus salinan lampiran lama saat foto catatan diganti atau catatan dihapus
+- [ ] Menambahkan pengujian regresi untuk persistensi lampiran setelah foto galeri dihapus
+- [x] Menentukan format backup FINWARD yang mencakup catatan, dua ruang sandi, foto, dan tema
+- [x] Menambahkan ekspor data ke file backup melalui dialog berbagi/penyimpanan perangkat
+- [x] Menambahkan impor file backup dengan validasi format dan konfirmasi penggantian data
+- [x] Menyalin kembali foto lampiran ke penyimpanan internal saat restore
+- [x] Menambahkan antarmuka Backup & Restore pada Pengaturan
+- [x] Menjalankan type-check, lint, dan test untuk alur backup/restore
+- [ ] Menentukan integrasi Google Drive dan izin akses yang diperlukan
+- [ ] Menambahkan autentikasi Google Drive tanpa menyimpan kata sandi akun
+- [ ] Menambahkan upload backup FINWARD ke Google Drive
+- [ ] Menambahkan pemilihan dan restore backup dari Google Drive
+- [ ] Menambahkan status koneksi, error handling, dan logout Drive
+- [ ] Menjalankan pengujian integrasi Drive dan backup lintas perangkat
+- [x] Menambahkan tombol Simpan ke Google Drive melalui menu berbagi Android
+- [x] Menampilkan instruksi bahwa pengguna memilih Google Drive, akun, dan folder dari share sheet
+- [x] Memastikan semua teks, subtitle, tombol, error, dan input mengikuti warna tema aktif
+- [x] Memastikan layar keamanan dan Pengaturan tetap memiliki kontras yang benar pada mode terang
+- [ ] Menjalankan pengujian regresi untuk pergantian tema dan keterbacaan teks
+- [x] Mencegah share sheet ekspor dan file picker impor memicu layar sandi
+- [x] Mengubah ekstensi ekspor menjadi .finward dengan MIME type backup FINWARD
+- [x] Memvalidasi dan tetap mendukung pemulihan file backup FINWARD secara aman
+- [ ] Menambahkan pengujian regresi ekspor/impor tanpa unlock ulang
+- [x] Membuat kode pemulihan offline sekali pakai untuk akses darurat
+- [x] Menampilkan kode pemulihan saat setup dan menyediakan alur pemulihan sandi
+- [x] Menghapus baris Penyimpanan lokal dari Pengaturan
+- [x] Menyisakan Mode Gelap/Terang dan Backup & Restore pada Pengaturan
+- [x] Menambahkan status Hide pada model catatan dan aksi sembunyikan
+- [x] Menampilkan tulisan Batalkan di sebelah panah back pada layar edit sesuai alur Hide
+- [x] Menambahkan pencarian catatan Hide dengan judul exact match, termasuk huruf besar-kecil dan angka
+- [x] Menjalankan pengujian regresi untuk recovery code, Hide, dan Pengaturan
+- [x] Mengubah fungsi tombol Batalkan di header editor menjadi aksi Hide tersamar
+- [x] Memastikan tombol Batalkan menyimpan catatan sebagai tersembunyi dan keluar dari editor dengan aman
+- [x] Mengubah crop foto menjadi rasio persegi 1:1
+- [x] Menyamakan thumbnail menjadi persegi dengan sudut sedikit membulat
+- [x] Memastikan hasil crop tersimpan dan tetap tampil konsisten setelah restore backup
+- [x] Menghapus tombol Hide dan Tampilkan dari modal detail catatan
+- [x] Membuat tombol Batalkan menampilkan kembali catatan tersembunyi setelah exact-match dibuka
+- [x] Memastikan catatan biasa tetap disembunyikan melalui tombol Batalkan di editor
+- [x] Menghapus switch dan keterangan Mode Terang dari Pengaturan
+- [x] Mengunci ThemeProvider serta seluruh aplikasi pada Mode Gelap
+- [x] Memastikan Backup & Restore tetap tersisa di Pengaturan
+- [x] Menjalankan pemeriksaan kualitas setelah Mode Terang dihapus
+
+- [x] Tambahkan model tags/kategori pada catatan dan kompatibilitas data lama
+- [x] Tambahkan editor untuk membuat, menghapus, dan memilih tag
+- [x] Tampilkan tag pada kartu/detail catatan serta dukung pencarian dan filter tag
+- [x] Sertakan tag dalam ekspor dan restore backup `.finward`
+- [x] Jalankan type-check, lint, dan test untuk fitur tag
+
+- [x] Diagnosis dan perbaiki build APK yang gagal pada progres 1%
+- [x] Validasi konfigurasi Expo Android dan hasil pemeriksaan build setelah perbaikan
